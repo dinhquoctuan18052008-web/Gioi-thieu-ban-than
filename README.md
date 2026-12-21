@@ -1,5 +1,5 @@
 # Gioi-thieu-ban-than
-\nXin chào,Mình là Đinh Quốc Tuấn\n
+#Xin chào,Mình là Đinh Quốc Tuấn
 Mình học khoa CNNT-K67 Trường Đại học Giao Thông Vận Tải
 Mục tiêu nghề nghiệp: trở thành Software Engineer (Backend/Fullstack).
 Đang học: lập trình cơ bản, Git/GitHub, tiếng Anh chuyên ngành.
